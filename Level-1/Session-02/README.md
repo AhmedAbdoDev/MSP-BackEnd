@@ -57,6 +57,7 @@ Welcome to **Session 02** of the **MSP Backend Bootcamp**. In this session, we t
   - [Key Takeaways](#key-takeaways)
   - [🛠️ Practical Task (Tech): CLI Order Processor](#️-practical-task-tech-cli-order-processor)
     - [Setup Commands](#setup-commands)
+    - [Starter File Guidelines](#starter-file-guidelines)
     - [Requirements](#requirements)
   - [🎤 Presentation Task (Recap): Async Evolution](#-presentation-task-recap-async-evolution)
 
@@ -718,8 +719,14 @@ Build a standalone Node.js script (`orders.js`) that simulates a non-blocking re
 mkdir order-system && cd order-system
 code orders.js
 node orders.js
-code orders_log.txt
+code order_log.txt
 ```
+
+#### Starter File Guidelines
+
+Start from the provided `Task/orders.js` starter file and implement your logic inside the existing functions. Keep the function names, parameters, return structures, and `module.exports` / CommonJS structure unchanged.
+
+You can follow the starter code structure exactly as it is—there is no need to add extra wrappers or redesign the architecture. Write or append all order logs to `./order_log.txt` in the project root directory.
 
 #### Requirements
 
@@ -747,7 +754,7 @@ code orders_log.txt
 
 4. **File Logging (`node:fs/promises`):**
 
-   * Save the final batch report to `orders_log.txt` using `writeFile` or `appendFile`.
+   * Save the final batch report to `./order_log.txt` using `writeFile` or `appendFile`.
 
 * **Deliverable:** Send your `orders.js` file privately before **Tuesday at 12:00 AM**.
 
