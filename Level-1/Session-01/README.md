@@ -1,6 +1,6 @@
 # 🧪 Session 01 — Backend Foundations & Networking Basics
 
-### 📊 [Session Slides](https://docs.google.com/presentation/d/10vy9LjxeU1v6Ys3kz3gSL8z-NmOSa11E/edit?usp=drive_link&ouid=110982600669219439801&rtpof=true&sd=true) · 🛠️ [Prerequisites & Setup](./Prerequisites/README.md) · 📚 [Level 1 Home](../README.md)
+### 📊 [Session Slides](https://docs.google.com/presentation/d/10vy9LjxeU1v6Ys3kz3gSL8z-NmOSa11E) · 🛠️ [Prerequisites & Setup](./Prerequisites/README.md) · 📚 [Level 1 Home](../README.md)
 
 > *"Every request has a destination, and every response has a contract. Learn to engineer both."*
 

@@ -1,6 +1,6 @@
 # ⚡ Session 02 — Asynchronous JavaScript & Node.js Core Runtime
 
-### 📊 [Session Slides](https://docs.google.com/presentation/d/1zoTfNITltNeD8gwYutPAtk-N18a2Fz9-/edit?usp=drive_link&ouid=110982600669219439801&rtpof=true&sd=true) · 📖 [Extra Resources](https://docs.google.com/document/d/119c5jUTjKje42vfeFgQp-YGYbcBd47HgDK873XHKl8I/edit?usp=drive_link) · 📚 [Level 1 Home](../README.md)
+### 📊 [Session Slides](https://docs.google.com/presentation/d/1zoTfNITltNeD8gwYutPAtk-N18a2Fz9-) · 📖 [Extra Resources](https://docs.google.com/document/d/119c5jUTjKje42vfeFgQp-YGYbcBd47HgDK873XHKl8I) · 📚 [Level 1 Home](../README.md)
 
 > *"Never make the main thread sit and wait. Hand off the slow work, keep serving requests, and react when the bell rings."*
 

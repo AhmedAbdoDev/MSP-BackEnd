@@ -1,6 +1,6 @@
 # 🚀 Session 03 — HTTP Foundations, Express.js & REST APIs
 
-### 📊 [Session Slides](https://docs.google.com/presentation/d/1BN5UCpANk9kK9MfhzSfB2Q6WOgmojyhX)·  🛠️ [Prerequisites & Setup](./Prerequisites/README.md) · 📚 [Level 1 Home](../README.md)
+### 📊 [Session Slides](https://docs.google.com/presentation/d/1BN5UCpANk9kK9MfhzSfB2Q6WOgmojyhX) ·  🛠️ [Prerequisites & Setup](./Prerequisites/README.md) · 📖 [Extra Resources](https://docs.google.com/document/d/1pOjj3228SmZwX1jdyk67SIHWVChnueij) · 📚 [Level 1 Home](../README.md)
 
 > *"An API is a contract: the client states clearly what it needs, and the server responds with a predictable status and representation."*
 
