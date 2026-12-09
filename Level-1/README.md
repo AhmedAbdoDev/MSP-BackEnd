@@ -47,6 +47,8 @@ Only delivered sessions are listed below. This table is updated after each compl
 | [Session 01 — Backend Foundations + Node.js](./Session-01/README.md) | Backend role, Client-Server architecture, request/response lifecycle, networking basics, IP addresses & ports, TCP vs. UDP, DNS, HTTP vs. HTTPS, Node.js introduction, required JavaScript fundamentals | — | Completed |
 | [Session 02 — Asynchronous JavaScript & Node.js Core Runtime](./Session-02/README.md) | Blocking vs. non-blocking I/O, Callbacks & Callback Hell, Promises (`all`, `allSettled`, `race`, `any`), `async/await` & error handling, Engine vs. Runtime, V8, `libuv` & Thread Pool, Built-in Core Modules, Event Loop phases & microtasks, `EventEmitter`, `worker_threads` | CLI Order Processor (`orders.js`) + Async Evolution Recap Presentation | Completed |
 | [Session 03 — HTTP & Express.js](./Session-03/README.md) | HTTP request/response anatomy, HTTP methods & idempotency, status codes (`1xx`–`5xx`), Express server setup & routing, route parameters (`req.params`), query strings (`req.query`), JSON body parsing (`express.json()`), middleware pipeline & order, centralized error handling, REST API design patterns, API testing & collections with Postman | Books REST API (`server.js`) + HTTP Request Tracing Presentation | Completed |
+| [Joint Session — Git & GitHub](./Git-and-GitHub/README.md) *(All MSP Tracks)* | Basic Terminal commands, Version Control Systems (VCS), repository setup & identity, Working Directory vs. Staging Area, commits & history, local undo (`git reset`), GitHub & remote repos (`origin`), `.gitignore`, branching & merging, Pull Requests (PRs), resolving merge conflicts, safe team undo (`git revert`) | Live Hands-On Labs & Team Pull Request Workflow (`MSP-Git-Playground`) | Completed |
+
 ---
 
 ## Learning Approach
@@ -64,3 +66,4 @@ Level 1 follows a hands-on, evidence-driven workflow:
 - [Repository Home](../README.md) — Program overview and track directory.
 - [Session 01 — Backend Foundations + Node.js](./Session-01/README.md) — Core concepts, notes, and walkthroughs for the first session.
 - [Session 01 — Prerequisites & Setup](./Session-01/Prerequisites/README.md) — Required local environment setup (Node.js 26, Visual Studio Code, and Postman).
+- [Joint Session — Git & GitHub](./Git-and-GitHub/README.md) — Version control, branching, Pull Requests, and collaborative GitHub workflows (prerequisite for upcoming backend project submissions).
